@@ -1,119 +1,28 @@
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=hoseinrza"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-graph?username=hoseinrza&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F97119138%3Fu%3Dde5d2dde213bab6d64395b1412924fbef4f64b33%26v%3D4&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/map-graph?username=hoseinrza&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F97119138%3Fu%3Dde5d2dde213bab6d64395b1412924fbef4f64b33%26v%3D4&mode=dark&v=2026-11-11" width="100%" alt="A map of AmirHossein Rezazadeh's projects" />
+</picture></a>
 
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-legend?username=hoseinrza&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/map-legend?username=hoseinrza&mode=dark&v=2026-11-11" width="100%" alt="Languages on the map" />
+</picture>
 
-# Amirhossein Rezazadeh
+<a href="https://github.com/hoseinrza">GitHub</a> · <a href="https://redwebs.ir">Website</a>
 
-### Software Developer · Computational Chemistry · Scientific Machine Learning
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-about?username=hoseinrza&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/atlas-about?username=hoseinrza&mode=dark&v=2026-11-11" width="100%" alt="About AmirHossein Rezazadeh: Web Developer | React, JavaScript, UI/UX | Shipping real-world products and experimenting with machine learning for scientific problems" />
+</picture>
 
-Building software at the intersection of engineering and science.
+### Up close
 
-[![GitHub](https://img.shields.io/badge/GitHub-hoseinrza-181717?style=for-the-badge&logo=github)](https://github.com/hoseinrza)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/amirhossein-rezazadeh-3906602a9/)
-[![Email](https://img.shields.io/badge/Email-Contact-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white)](mailto:amir1382re@gmail.com)
+<a href="https://github.com/hoseinrza/shoptelgram"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=hoseinrza&i=0&r=shoptelgram&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=hoseinrza&i=0&r=shoptelgram&mode=dark&v=2026-11-11" width="49%" alt="shoptelgram: A complete, production-ready Telegram shop bot on Cloudflare Workers + KV — serverless, no extra database, near-zero cost on the free tier. Features product browsing &amp; categories, cart, order placement &amp; tracking, support, and a full admin panel (add/edit products, manage orders, sales stats, broadcasts). Fully Persian UI. MIT licensed." /></picture></a> <a href="https://redwebs.ir"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=hoseinrza&i=1&r=OpenBridge&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=hoseinrza&i=1&r=OpenBridge&mode=dark&v=2026-11-11" width="49%" alt="OpenBridge: A modern internet-based messaging app designed to keep you connected with fast and reliable communication. Supports real-time messaging, secure file sharing, and seamless communication across devices over the internet." /></picture></a>
+<a href="https://github.com/hoseinrza/SEO-Agent"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=hoseinrza&i=2&r=SEO-Agent&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=hoseinrza&i=2&r=SEO-Agent&mode=dark&v=2026-11-11" width="49%" alt="SEO-Agent: An intelligent SEO management agent that performs website audits, builds keyword databases, analyzes competitors, and generates actionable SEO reports." /></picture></a> <a href="https://hoseinrza-github-io.vercel.app"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=hoseinrza&i=3&r=Persian-Pedigree&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=hoseinrza&i=3&r=Persian-Pedigree&mode=dark&v=2026-11-11" width="49%" alt="Persian-Pedigree: This project is a Pedigree Application (Family Tree App) that runs directly in the browser. It is designed to visualize family trees with medical genetics notation, making it especially useful for genetic counseling, teaching, or research." /></picture></a>
 
-</div>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-log?username=hoseinrza&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/atlas-log?username=hoseinrza&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
 
----
-
-## About Me
-
-I am a software developer with a **BSc in Chemistry from Shahid Beheshti University**. My interests span backend engineering, scientific computing, and computational chemistry.
-
-- **Software Engineering:** Developing PHP-based WordPress and WooCommerce systems, custom plugins, REST APIs, and platform integrations at **Tamland (EdTech)**.
-- **Scientific Computing:** Building research-oriented tools and machine-learning workflows for molecular and atomistic modelling.
-- **Research:** Exploring computational chemistry, molecular machine learning, and scientific software.
-
-I value reproducible experiments, maintainable code, meaningful benchmarks, and transparent reporting of limitations.
-
-## Selected Projects
-
-### [Molecular Intelligence](https://github.com/hoseinrza/Molecular-Intelligence)
-
-**Rust · Molecular Machine Learning · QM9**
-
-A modular, Rust-first project for molecular property prediction, focusing on HOMO, LUMO, and HOMO–LUMO gap prediction using the QM9 dataset.
-
-- Exploring molecular representations and machine-learning architectures.
-- Benchmarking implementation performance across Rust and Python workflows.
-- Emphasizing reproducibility and clear evaluation.
-
-### [Atomistic Intelligence Lab](https://github.com/hoseinrza/Atomistic-Intelligence-Lab)
-
-**Python · Scientific ML · Computational Materials**
-
-A research-oriented project investigating physics-informed neural networks and atomistic modelling, including work related to aluminium bond-order potentials.
-
-- Reproduction-oriented implementation and validation.
-- Connecting physical constraints with machine-learning methods.
-
-### [Personal Portfolio](https://github.com/hoseinrza/portfolio)
-
-**React · TypeScript · Vite**
-
-A personal portfolio showcasing software engineering work, technical interests, and selected projects.
-
-## Professional Experience
-
-### PHP Developer — Tamland (EdTech)
-
-- Develop and maintain custom WordPress and WooCommerce functionality.
-- Build reusable Elementor components and REST API endpoints.
-- Implement role-based workflows and administrative tools.
-- Investigate database queries and performance issues in data-intensive features.
-- Integrate platform components while preserving existing business logic and compatibility.
-
-## Research Interests
-
-- Computational Chemistry
-- Molecular Machine Learning
-- Chemometrics and Data Analysis
-- Atomistic Modelling
-- Scientific Computing
-- Physics-informed Machine Learning
-
-## Technology Stack
-
-<div align="center">
-
-### Languages
-
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-
-### Frameworks & Platforms
-
-![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
-![WooCommerce](https://img.shields.io/badge/WooCommerce-96588A?style=for-the-badge&logo=woocommerce&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-
-### Tools & Data
-
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-
-</div>
-
-## GitHub Statistics
-
-<div align="center">
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=hoseinrza&theme=tokyonight&hide_border=true)](https://github.com/hoseinrza)
-
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=hoseinrza&layout=compact&theme=tokyonight&hide_border=true)](https://github.com/hoseinrza)
-
-</div>
-
----
-
-<div align="center">
-
-**Interested in the intersection of reliable software and rigorous science.**
-
-[GitHub](https://github.com/hoseinrza) · [LinkedIn](https://www.linkedin.com/in/amirhossein-rezazadeh-3906602a9/) · [Email](mailto:amir1382re@gmail.com)
-
-</div>
+<sub>Project Map · drawn from my public repositories · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=hoseinrza">GitSkins</a></sub>
